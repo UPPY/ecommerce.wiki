@@ -19,3 +19,12 @@ Entity relations
 3. Product Category 
 3. Order (Has a reference to Product and 
 4. 
+
+Key architecture goals
+
+1. To be able to meet the following quantum of load to start with and eventually scale
+ a. Total registered users 1 Million
+ b. DAU 1000 users
+ c. Total orders placed per day 1000
+
+2. Cyber security (To be able to secure the service)
