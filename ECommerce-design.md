@@ -42,3 +42,19 @@ The following will be list of Microservices
 5. payment service
 
 
+
+
+Technology choices
+
+1. Product catalogue needs to be served with minimal latency. So a distributed redis cache can be used. The actual storage can be in a NoSQL since the product attributes can be unstructured. Can use cosmos or dynamo db
+2. User management can be done using a standard OAUTH2 provider like OKTA, PING or MS Azure AD. The references to the users can be stored in SQL db
+3. For managing orders a transactional RDBMS will ensure consistency. Will use a hosted db like cockroach or leverage Azure SQL
+4. The payment service will use RDBMS (A different schema on same db server instance or a different db)
+5. All above services will be Microservices hosted in a managed K8S env like cloud foundry or open shift.
+6. The recommendation system service can also be run as a service that front ends the summary of map reduce jobs that can be run. Apache spark or plain Hadoop can be leveraged for compute
+7. A reverse proxy like KONG or Azure API management service can be used to enforce API security settings and rate limiting
+8. A traffic manager can be sued to route traffic based on latency
+
+
+
+
