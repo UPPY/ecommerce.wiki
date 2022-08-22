@@ -26,5 +26,19 @@ Key architecture goals
  a. Total registered users 1 Million
  b. DAU 1000 users
  c. Total orders placed per day 1000
-
+2. Availability of 99.95
 2. Cyber security (To be able to secure the service)
+3. Response times < 1 second for product catalogue
+4. Response time < 3 seconds for order confirmation (subject to the response from PGI)
+5. Strong consistency guarentees.
+
+Logical architecture diagram
+
+The following will be list of Microservices
+1. Product catalogue management
+2. Usermanagement
+3. Order management
+4. Recommendation systems (may need map reduce jobs)
+5. payment service
+
+
