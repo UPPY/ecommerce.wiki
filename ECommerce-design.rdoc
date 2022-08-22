@@ -34,6 +34,9 @@ Key architecture goals
 
 Logical architecture diagram
 
+<img width="106" alt="image" src="https://user-images.githubusercontent.com/1179787/185921807-882124cf-bb20-4172-b429-d0a4dcffa893.png">
+
+
 The following will be list of Microservices
 1. Product catalogue management
 2. Usermanagement
